@@ -1,0 +1,17 @@
+
+/* COMBINATORS */
+section p{
+    color: aqua;
+}
+
+article div p{
+    color: red;
+}
+
+/* CHILD immiediate child  */
+section>div>p{
+
+}
+
+/* adjacent and genral siblings */
+

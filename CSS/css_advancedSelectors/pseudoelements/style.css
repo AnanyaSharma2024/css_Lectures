@@ -1,0 +1,27 @@
+div::first-letter{
+    font-size: 50px;
+}
+
+p::first-line{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+/* span::first-line{ YEH NHI CHALEGI KYU KI ELEMENT H PSEUDO BUT AND SPAN INLINE H
+    font-size: 100px;
+    color: blueviolet;
+} */
+
+/* ISSE KOI CHANGE NHI HOGA
+a[href='https://google.com']::first-letter{
+    color:  red;
+    font-size: 100px;
+} */
+
+span::before{
+    content: \1F4F1; /*UNICODE*/
+}
+
+/* LINK SE LINE HATANE KE LIYE */
+a{
+    text-decoration: none;
+}

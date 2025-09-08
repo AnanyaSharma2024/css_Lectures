@@ -1,0 +1,9 @@
+:root{
+    --bg-color-red: #b71111;
+    --bg-color-yellow: #aed817;
+}
+
+
+article , h2 , h3{
+    background-color: var(--bg-color-red);
+}

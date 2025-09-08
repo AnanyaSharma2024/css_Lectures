@@ -1,0 +1,43 @@
+li{
+    background-color: lightpink;
+}
+
+div{
+    border: 3px solid black;
+    background-color: aquamarine;
+}
+
+#anni{
+    background-color: lightgray;
+}
+
+#sam{
+    text-decoration: underline darkblue;
+}
+
+.kirti{
+    background-color: grey;
+}
+
+/*ATTRIBUTE SELECTOR*/
+a[href='https://in.search.yahoo.com/?fr2=inr']{
+    font-size: 40px;
+    background-color: bisque;
+}
+
+input[type='text']{
+    border: 3px dashed brown;
+}
+
+input[disabled]{
+    font-size: 30px;
+    background-color: aquamarine;
+}
+
+*{
+    border: 20px solid pink;
+}
+ 
+body{
+    background-color: maroon;
+}

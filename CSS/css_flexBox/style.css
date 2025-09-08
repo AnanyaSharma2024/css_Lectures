@@ -1,0 +1,36 @@
+.parent{
+    width: 800px;
+    border: 5px solid black;
+    height: 600px;
+    background-color: aquamarine;
+    margin: 40px auto;
+    display: flex;
+    flex-direction: row;
+    /* flex-direction: column-reverse; */
+    /* flex-direction: row-reverse; */
+    /* justify-content: flex-start; THIS IS THE DEFAULT PROPERTY*/
+    /* justify-content: center; */
+    /* justify-content: end; */
+    /* justify-content: space-between;*/
+    justify-content: space-around; 
+    flex-wrap: wrap;
+    /* align-items: stretch; */
+    /* align-items: flex-start; UPAR CHIPKE H END SE NEECHE CHIPAK JAYENGE*/
+}
+
+div{
+    height: 150px;
+    width: 150px;
+    border: 1px solid black;
+    font-size: 25px;
+}
+
+div:nth-last-of-type(5){
+    flex-basis: 250px;
+    flex-grow: 1;
+}
+
+div:nth-last-of-type(4){
+    flex-basis: 250px;
+    flex-grow: 1;
+}

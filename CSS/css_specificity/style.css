@@ -1,0 +1,23 @@
+#sam{
+    color: red;
+}
+
+.anni{
+    color: blue;
+}
+
+div{
+    color: orange;
+}
+
+ol{
+    font-size: 40px;
+    color: brown;
+}
+
+ol>li{
+    color: yellow;
+    text-decoration: line-through;
+
+}
+

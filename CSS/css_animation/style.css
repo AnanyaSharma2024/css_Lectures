@@ -1,0 +1,36 @@
+.box{
+    width: 100px;
+    height: 100px;
+    background-color: cornflowerblue;
+    border: 2px solid black;
+}
+
+.box:hover{
+    background-color: darkseagreen;
+    height: 800px;
+    animation: increaseHeight;
+    animation-duration: 2s;
+    /* animation-timing-function: ease-in; ease in ease out yeh sab h */
+    animation-iteration-count: 4;
+    /* infinitebhi  */
+    /* animation-direction: alternate; */
+    /* animation-direction: alternate-reverse; */
+    animation-fill-mode: forwards ;
+    /* animation-play-state: paused bhi ho sakta h and running bhi; */
+    
+}
+
+@keyframes increaseHeight {
+    0%{
+        height: 100px;
+        background-color: pink;
+    }
+    25%{
+        height: 500px;
+        background-color: yellow;
+    }
+    100%{
+        height: 800px;
+        background-color: maroon;
+    }
+}

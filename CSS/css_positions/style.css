@@ -1,0 +1,31 @@
+div{
+    display: inline-block;
+    width: 200px;
+    height: 200px;
+    border: solid black 2px;
+    margin: 5px;
+}
+
+/* STATIC */
+#static #middle{
+    position: static;
+    top: 100px;
+}
+
+#relative #middle{
+    position: relative;
+    top: 100px;
+    left: 100px;
+}
+/* ABSOLUTE */
+#absolute #middle{
+    position: absolute;
+    top: 100px;
+    left: 100px;
+}
+/* FIXED */
+#fixed #middle{
+    position: fixed;
+    top: 100px;
+    left: 100px;
+}

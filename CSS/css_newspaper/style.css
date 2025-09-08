@@ -1,0 +1,36 @@
+section{
+    width: 70vw;
+    border: 5px solid lightgray;
+    margin: 30px auto;
+    height: 75vh;
+    overflow: scroll;
+}
+
+img{
+    width: 250px;
+    float: left;
+    margin: 10px;
+}
+
+article{
+    margin: 15px;
+}
+
+h1{
+    text-align: center;
+    text-shadow: 2px 2px 2px grey;
+}
+
+h2{
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+p{
+    margin: 10px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    line-height: 1em;
+}
+
+.clear{
+    clear: left;
+}

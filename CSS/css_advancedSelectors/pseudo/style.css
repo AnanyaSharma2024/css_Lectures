@@ -1,0 +1,29 @@
+/* HOVER */
+h1{
+    background-color: palevioletred;
+}
+
+h1:hover{
+    background-color: red;
+}
+
+input:hover{
+    background-color: bisque;
+    border: dotted 3px yellow;
+}
+/* ACTIVE */
+a[href='https://www.wikipedia.org/']:active{
+    color: red;
+}
+
+a[href='https://www.reddit.com/']:visited{
+    color: magenta;
+}
+/* FOCUS */
+input:focus{
+    background-color: chartreuse;
+}
+/* NTH OF */
+li:nth-of-type(odd){
+    color: red;
+}

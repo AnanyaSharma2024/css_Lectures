@@ -1,0 +1,32 @@
+p:nth-of-type(1){
+    font-family: san-serif;
+    font-size: 30px;
+    font-weight: 100;
+    line-height: 1.1rem;
+    letter-spacing: 1rem;
+}
+
+h1{
+    /* AUTO LEFT AND RIGHT KE LIYE HOTA H AND MARGIN 10PX VO TOP AND BOTTOM KE LIYE BUT AUTO LIKHNE SE KOI MOVEMENT ISILIYE NHI HO RHA H KYUKI DEFAULT H1 NE 100% BLOCK ELEMENT KI JAGAH LE RHKI H  */
+    margin: 10px auto;
+    text-align: center;
+    text-shadow: 5px 5px  1px grey;
+}
+
+h2{
+    margin: 10px auto;
+    text-align: center;
+    text-shadow: 5px -5px  3px grey;
+}
+
+h3{
+    margin: 10px auto;
+    text-align: center;
+    text-shadow: 
+    5px -5px  3px purple,
+    -5px 5px  3px maroon;
+    border: 2px solid black;
+    box-shadow: 
+    5px -5px 1px grey,
+    -5px 5px 1px grey;
+}

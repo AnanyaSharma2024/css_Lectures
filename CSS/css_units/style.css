@@ -1,0 +1,31 @@
+#abs{
+    font-weight:1000;
+}
+
+/* relative */
+/* em */
+/* .fs{
+    font-size: 40px;
+}
+
+ul li{
+    font-size: 2em;
+} */
+
+/* percentage */
+/* .a1{
+    font-size: 50%;
+} */
+
+.a1 p{
+    font-size: 50%;
+}
+
+/* rem */
+.fs{
+    font-size: 40px;
+}
+
+ul li{
+    font-size: 2rem;
+}

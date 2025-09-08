@@ -1,0 +1,22 @@
+p{
+    /* ISSE SCROLL BAR NEECHE AATA H WEBSITE KE */
+    white-space: nowrap; 
+    /* overflow: hidden; */
+    /* ISSE TEXT KE EKDUM NEECHE AATA H SCROLL BAR */
+    overflow: scroll;
+    /* ENDING M THREE DOTS AATE H NAZAR JISSE PATA CHALTA H KI AAGE AUR CHEEZEIN H  */
+    text-decoration: ellipsis;
+    /* AGR TEXT DECO CLIP KRDETE TOH AAGE NHI JAA PATA YEH  */
+} 
+
+/* BUT AGAR HUM CHAHTE H KI PRO DIKHE AND HUM CHATE H KI JAB HUM TEXT PR HOVER KARE TAB SCROLL BAR DIKHE TAB TOH HUM ESSE KRTE HAI  */
+#para{
+    color: red;
+    white-space: nowrap;
+    overflow: hidden;
+    text-decoration: ellipsis;
+}
+#para:hover{
+    overflow: scroll;
+    text-decoration: clip;
+}

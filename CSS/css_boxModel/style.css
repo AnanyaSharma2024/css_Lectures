@@ -1,0 +1,9 @@
+.box{
+    width: 200px;
+    background-color: yellow;
+    height: 200px;
+    border: 3px dashed blue;
+    margin: 50px;
+    padding: 60px;
+    /* MARGIN PADDING BORDER IN SAB KE TOP BOTTOM LEFT RIGHT HOTE H  */
+}

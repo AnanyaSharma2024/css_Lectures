@@ -1,0 +1,5 @@
+a[href *='https']{
+    color: darkcyan;
+}
+
+/* starts with, ends with, present anywhere */
